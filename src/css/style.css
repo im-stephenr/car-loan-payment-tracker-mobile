@@ -1,0 +1,59 @@
+@import "tailwindcss";
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+:root {
+  --nav-bg: theme(colors.red.700);
+  --sidebar-bg: theme(colors.red.700);
+}
+
+/* Nav */
+.custom-container {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.nav-bar {
+  position: relative;
+  display: block;
+  text-align: center;
+  padding-top: 50px;
+  width: 100%;
+  /* top: env(safe-area-inset-top); */
+  background-color: var(--nav-bg);
+  box-shadow: 0px 4px 18px -10px rgba(0, 0, 0, 1);
+  -webkit-box-shadow: 0px 4px 18px -10px rgba(0, 0, 0, 1);
+  -moz-box-shadow: 0px 4px 18px -10px rgba(0, 0, 0, 1);
+}
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.bar1,
+.bar2,
+.bar3 {
+  width: 35px;
+  height: 5px;
+  background-color: #ffffff;
+  margin: 6px 0;
+  transition: 0.4s;
+}
+
+.change .bar1 {
+  transform: translate(0, 11px) rotate(-45deg);
+}
+
+.change .bar2 {
+  opacity: 0;
+}
+
+.change .bar3 {
+  transform: translate(0, -11px) rotate(45deg);
+}
+
+/* Sidebar */

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CLPT</string>
+    <string name="title_activity_main">CLPT</string>
+    <string name="package_name">com.clpt.myapp</string>
+    <string name="custom_url_scheme">com.clpt.myapp</string>
+</resources>
