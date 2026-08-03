@@ -52,6 +52,11 @@ const loadPayments = async () => {
   if (value) {
     payments.value = JSON.parse(value);
 
+    // Sort by dateAdded descending (newest first)
+    payments.value.sort(
+      (a, b) => new Date(b.date_paid) - new Date(a.date_paid),
+    );
+
     // Loop through payments receipt and assign a readable photo from local storage
     for (const p of payments.value) {
       if (p.receipt) {
@@ -225,7 +230,8 @@ loadCarLoanDetailsData();
                 ₱
               </div>
               <input
-                type="text"
+                type="number"
+                step="any"
                 v-model="form.amount"
                 placeholder="0.00"
                 class="block min-w-0 grow py-1.5 pr-3 pl-1 text-base text-gray-900 placeholder:text-gray-400 focus:outline-none sm:text-sm/6"
@@ -340,14 +346,14 @@ loadCarLoanDetailsData();
 
         <button
           type="submit"
-          class="bg-red-700 mt-5 hover:bg-red-500 text-white font-bold py-2 px-4 border border-red-700 rounded"
+          class="bg-green-700 mt-5 hover:bg-green-500 text-white font-bold py-2 px-4 border border-green-700 rounded"
         >
           {{ form.index === "" ? "Add Payment" : "Update Payment" }}
         </button>
         <button
           type="button"
           @click.prevent="handleClearForm"
-          class="bg-green-700 mt-5 ml-10 hover:bg-green-500 text-white font-bold py-2 px-4 border border-green-700 rounded"
+          class="bg-gray-700 mt-5 ml-10 hover:bg-gray-500 text-white font-bold py-2 px-4 border border-gray-700 rounded"
         >
           Clear Form
         </button>

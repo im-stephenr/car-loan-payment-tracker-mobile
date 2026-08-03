@@ -230,8 +230,7 @@ otherSettingsData();
       </div>
 
       <!-- Payment History -->
-
-      <div class="overflow-x-scroll mt-5 p-5 z-100">
+      <div class="mt-5 p-5 z-100">
         <h3 class="text-xl">Payment History</h3>
         <PaymentsTable
           :payments="payments"
