@@ -72,3 +72,8 @@ npx cap sync
     Contributions are welcome! Please feel free to fork the repository and submit
     pull requests or feature suggestions.
   </p>
+  
+<img width="1080" height="2340" alt="Screenshot_20260813_105144_CLPT" src="https://github.com/user-attachments/assets/060cfb3b-27f5-45cd-af5f-0e527cd22cca" />
+
+
+  
